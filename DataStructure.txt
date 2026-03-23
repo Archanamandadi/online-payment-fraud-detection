@@ -1,0 +1,32 @@
+Representing Fine-Grained Co-Occurrences for Behavior-Based Fraud Detection in Online Payment Services
+
+IEEE Transactions on Dependable and Secure Computing,Volume:19,Issue:1,Issue Date:01.Jan.-Feb.2022
+
+Online Payment Services, Fraud Detection, Network Embedding, User Behavioral Modeling
+
+
+Representing_FineGrained_CoOccurrences
+
+representing_fineGrained_coOccurrences
+
+
+
+
+Fraud_Detection_in_Online_Payment
+
+
+step
+Product_name
+type
+amount
+nameOrig
+oldbalanceOrg
+newbalanceOrig
+nameDest
+oldbalanceDest
+newbalanceDest
+Prediction
+
+
+
+varchar(300) NOT NULL,
